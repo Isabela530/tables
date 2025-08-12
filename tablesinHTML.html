@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables in HTML</title>
+    <style>
+       body {
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 0;
+        background-color: rgb(227, 164, 230);
+        text-align: center;
+        margin: 0;
+       }
+     header {
+        width: 100%;
+        height: 200px;
+        margin: 20px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 50px;
+     }
+
+    h1 {
+        font-size: 2.5em;
+        color: rgb(243, 255, 247);
+        margin: 0;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.4); /* makes text pop */
+}   
+       table {
+            border-collapse: collapse;
+            width: 800px;
+            background: pink;
+            margin: 0 auto;
+        }
+        th, td {
+            border: 2px solid #ccc;
+            padding: 15px;
+            text-align: center;
+            overflow: hidden;
+        }
+        th {
+            background-color: antiquewhite ;
+            color: blueviolet;
+        }
+        tr:nth-child(even) {
+            background-color: blanchedalmond;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎶 My favorite songs!🎵 </h1>
+    </header>
+
+    <table>
+        <tr>
+            <th>Song name</th>
+            <th>Singer name</th>
+            <th>Album</th>
+            <th>Publish Year</th>
+            <th>Picture</th>
+        </tr>
+        <tr>
+            <td>Golden</td>
+            <td>Huntrex</td>
+            <td>Golden</td>
+            <td>2025</td>
+            <td><img src="Huntr-x Golden.png" alt="huntix" width="300" height="300"></td>
+        </tr>
+        <tr>
+            <td>Your Idol</td>
+            <td>Saja Boys</td>
+            <td>Bad Boys</td>
+            <td>2025</td>
+            <td><img src="sajaboys.jpg" alt="badboys" width="300" height="300"></td>
+        </tr>
+        <tr>
+            <td>Smooth Criminal</td>
+            <td>Michael Jackson</td>
+            <td>Bad</td>
+            <td>1988</td>
+            <td><img src="michael jackson bad.webp" alt="Bad" width="400" height="400"></td>
+        </tr>
+        <tr>
+            <td>What a Wonderful World</td>
+            <td>Louis Armstrong</td>
+            <td>What A Wonderful World</td>
+            <td>1967</td>
+            <td><img src="louis armstrong jazz.jpg" alt="king_of_Jazz" width="300" height="300"></td>
+        </tr>
+        <tr>
+            <td>These Days</td>
+            <td>Rudimental</td>
+            <td>Toast to our difference</td>
+            <td>2018</td>
+            <td><img src="Rudimental.jpg" alt="pop" width="300" height="300"></td>
+        </tr>
+        <tr>
+            <td>Last Resort</td>
+            <td>Papa Roach</td>
+            <td>Infest</td>
+            <td>2000</td>
+            <td><img src="Last resort.jpg" alt="Rock" width="300" height="300"></td>
+        </tr>
+        <tr> 
+            <td>Back in Black</td>
+            <td>AC/DC</td>    
+            <td>Back in Black</td>
+            <td>1980</td>
+            <td><img src="ACDC.jpg" alt="Roll" width="300" height="300"></td>
+        </tr>
+        <tr>
+            <td>Dramaturgy</td>
+            <td>Eve</td>
+            <td>Bunka</td>
+            <td>2017</td>
+            <td><img src="eve.jpg" alt="anime" width="300" height="300"></td>
+        </tr>
+    </table>
+</body>
+</html>
+
